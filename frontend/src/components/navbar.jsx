@@ -2,14 +2,13 @@
 import React, { useState } from 'react';
 import '../css/navbar.css'; 
 import { Link, useNavigate } from 'react-router-dom';
-import toast from 'react-hot-toast';
 
 const NavBar = () => {
   const navigate = useNavigate();
   return (
     <nav className="navbar">
       <div className="container">
-        <Link to="/home" className="logo">
+        <Link to="/" className="logo">
           <span className="logo-text">Url Shortener</span>
         </Link>
         <div className="navbar-links">

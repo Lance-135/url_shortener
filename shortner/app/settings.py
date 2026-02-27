@@ -13,6 +13,8 @@ class Settings(BaseSettings):
     DATABASE_POOL_SIZE: int = 20
     DATABASE_MAX_OVERFLOW: int = 10
 
+    CORS_ORIGIN: str = "http://localhost:5173"
+
     DOMAIN: str = "http://localhost:8000"
 
     model_config = SettingsConfigDict(
