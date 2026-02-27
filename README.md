@@ -37,3 +37,6 @@ When a user attempts to create a short URL, the dependency checks their IP addre
    - **Outside the window** — The record is updated: `window_start_at` is reset to now and the counter is set back to 1. The request is allowed.
 
 The frontend uses the returned `wait_time` to display a countdown timer to the user.
+
+Note: To avoid any confusions, I omitted .env files for the backend and instead pasted their contents in the app/settings.py files. Therefore, the attributes of Settings class now contain actual values instead of a template.
+
