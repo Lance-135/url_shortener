@@ -4,8 +4,8 @@ A full-stack URL shortener with click analytics and rate limiting.
 
 ## Tech Stack
 
-- **Frontend** — React + Vite
-- **Backend** — FastAPI
+- **Frontend(frontend)** — React + Vite
+- **Backend(shortner)** — FastAPI
 - **Database** — PostgreSQL
 
 ## Running the Project
