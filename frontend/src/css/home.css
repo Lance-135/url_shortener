@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&display=swap');
+
+.Home-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  background: #0d0d12;
+  font-family: 'DM Mono', monospace;
+  padding: 2rem;
+}
+
+.Home-container h1 {
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: #d8d8e8;
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+
+.Home-container input {
+  width: 100%;
+  max-width: 480px;
+  padding: 0.7rem 1rem;
+  background: #13131a;
+  border: 1px solid #252530;
+  border-radius: 4px;
+  color: #d8d8e8;
+  font-family: 'DM Mono', monospace;
+  font-size: 0.82rem;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.Home-container input:focus {
+  border-color: #00c896;
+}
+
+.Home-container input::placeholder {
+  color: #5a5a70;
+}
+
+.Home-container button {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #0d0d12;
+  background: #00c896;
+  border: none;
+  border-radius: 4px;
+  padding: 0.6rem 1.4rem;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.Home-container button:hover {
+  opacity: 0.85;
+}
+
+.Home-container p {
+  font-size: 0.78rem;
+  color: #5a5a70;
+}
+
+.Home-container p a,
+.Home-container p span {
+  color: #00c896;
+}
