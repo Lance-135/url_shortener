@@ -29,7 +29,7 @@ async def rate_limiter(request: Request, db: AsyncSession = Depends(get_db)):
         limit = 5
         if frequency_data.click_counter >= limit:
             raise HTTPException(
-                status_code=429,  # Too Many Requests
+                status_code=429,
                 detail={
                     "error": "Too many requests, try again later",
                     "wait_time": int(60 - time_difference),

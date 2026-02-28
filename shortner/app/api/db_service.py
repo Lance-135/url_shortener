@@ -52,7 +52,6 @@ class DBService:
         db: AsyncSession, alias_id: UUID, time: datetime
     ):
         """fetch click information for a url for last 7 days"""
-        seven_day_time = datetime.now(timezone.utc) - timedelta(days=7)
 
         result = await db.execute(
             select(
